@@ -80,9 +80,12 @@
       Danh sách tệp mở gần đây, vị trí trang đang đọc và tùy chọn giao diện (sáng/tối, nền giấy, tốc độ đọc) được lưu hoàn toàn cục bộ trong vùng bộ nhớ riêng của ứng dụng trên máy bạn. Bạn có thể xóa sạch toàn bộ dữ liệu cục bộ này bất cứ lúc nào tại mục <strong>Cài đặt → Xóa dữ liệu</strong> hoặc gỡ cài đặt ứng dụng.
     </p>
 
-    <h2>4. Tính năng đọc giọng nói &amp; Đề xuất ngôn ngữ theo IP</h2>
+    <h2>4. Dịch trang PDF, đọc giọng nói &amp; Đề xuất ngôn ngữ theo IP</h2>
     <p>
-      Tính năng đọc to sử dụng trực tiếp bộ đọc giọng nói hệ thống có sẵn trên điện thoại của bạn (Android TextToSpeech / iOS Speech Synthesis). 4ma PDF không ghi âm và không truyền dữ liệu giọng nói về máy chủ riêng.
+      <strong>Dịch trang theo yêu cầu:</strong> Việc mở và đọc PDF diễn ra hoàn toàn ngoại tuyến. Chỉ khi bạn chủ động bấm sang chế độ <strong>Dịch</strong>, văn bản trích xuất của trang đang xem mới được gửi qua kết nối mã hóa HTTPS tới dịch vụ dịch thuật trực tuyến để trả về bản dịch. Bản dịch sau đó được lưu đệm cục bộ trên máy bạn để xem lại ngoại tuyến và <strong>4ma Studio không lưu trữ tài liệu của bạn trên máy chủ riêng</strong>.
+    </p>
+    <p>
+      <strong>Đọc giọng nói (TTS):</strong> Sử dụng trực tiếp bộ đọc giọng nói hệ thống có sẵn trên điện thoại của bạn (Android TextToSpeech / iOS Speech Synthesis). 4ma PDF không ghi âm và không truyền dữ liệu giọng nói về máy chủ riêng.
     </p>
     <p>
       Khi thiết bị có kết nối mạng ở lần mở đầu tiên sau khi cài đặt, ứng dụng chỉ thực hiện tra cứu mã quốc gia (ví dụ <code>VN</code> hoặc <code>US</code>) <strong>đúng 1 lần duy nhất</strong> dựa trên địa chỉ IP để đề xuất ngôn ngữ hiển thị phù hợp (Tiếng Việt hoặc English), sau đó giữ cố định lựa chọn của bạn và không tự tra cứu lại. Quá trình này không gửi bất kỳ tài liệu PDF hay thông tin nhận dạng cá nhân nào.
@@ -109,7 +112,8 @@
     </p>
     <ul>
       <li><strong>On-device file access:</strong> The app only reads PDF files explicitly selected by you via the system file picker (SAF) or opened from other apps.</li>
-      <li><strong>Local storage only:</strong> Recently opened files, reading positions, and display preferences are stored privately on your device and can be deleted anytime via <em>Settings → Clear data</em>.</li>
+      <li><strong>Local storage only:</strong> Recently opened files, reading positions, cached translated pages, and display preferences are stored privately on your device and can be deleted anytime via <em>Settings → Clear data</em>.</li>
+      <li><strong>On-demand page translation:</strong> Reading PDFs works offline. Only when you explicitly tap <em>Translate</em> is the extracted text of the active page sent over encrypted HTTPS to the translation service to return the translated text, which is then cached locally on your phone for offline re-reading (never stored on 4ma Studio servers).</li>
       <li><strong>Text-to-Speech &amp; One-Time IP Language Hint:</strong> Read-aloud uses your device's built-in system Text-to-Speech engine. On first launch after installation (if online), the app performs a single one-time IP country-code lookup solely to suggest Vietnamese or English UI, then remembers your language permanently with zero automatic repeat lookups and never transmits documents or personal data.</li>
       <li><strong>Contact:</strong> For privacy questions, contact <a href="mailto:fourma36@gmail.com">fourma36@gmail.com</a>.</li>
     </ul>
